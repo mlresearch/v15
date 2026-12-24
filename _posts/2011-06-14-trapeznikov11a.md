@@ -19,6 +19,7 @@ abstract: Active learning deals with the problem of selecting a small subset of 
   to initialization.
 pdf: http://proceedings.mlr.press/v15/trapeznikov11a/trapeznikov11a.pdf
 supplementary: http://proceedings.mlr.press/v15/trapeznikov11a/trapeznikov11aSupple.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: trapeznikov11a

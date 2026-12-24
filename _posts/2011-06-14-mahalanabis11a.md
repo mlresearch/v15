@@ -11,6 +11,7 @@ abstract: We consider the problem of estimating the parameters of a mixture of d
   samples and oracle calls, and our separation condition is much weaker than those
   required by unsupervised learning algorithms like [Arora 01, Vempala 02].
 pdf: http://proceedings.mlr.press/v15/mahalanabis11a/mahalanabis11a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: mahalanabis11a

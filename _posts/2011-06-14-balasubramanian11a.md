@@ -9,6 +9,7 @@ abstract: Many popular linear classifiers, such as logistic regression, boosting
   estimate is used for evaluating classifiers in transfer learning, and for training
   classifiers using exclusively unlabeled data.
 pdf: http://proceedings.mlr.press/v15/balasubramanian11a/balasubramanian11a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: balasubramanian11a

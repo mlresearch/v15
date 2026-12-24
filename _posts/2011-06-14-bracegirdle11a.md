@@ -10,6 +10,7 @@ abstract: Reset models are constrained switching latent Markov models in which t
   and reset linear dynamical systems.
 pdf: http://proceedings.mlr.press/v15/bracegirdle11a/bracegirdle11a.pdf
 supplementary: http://proceedings.mlr.press/v15/bracegirdle11a/bracegirdle11aSupple.zip
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: bracegirdle11a
