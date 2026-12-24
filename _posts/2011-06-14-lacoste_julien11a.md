@@ -23,6 +23,7 @@ lastpage: 424
 page: 416-424
 order: 416
 cycles: false
+bibtex_author: Lacoste--Julien, Simon and Husz{\'{a}}r, Ferenc and Ghahramani, Zoubin
 author:
 - given: Simon
   family: Lacoste–Julien

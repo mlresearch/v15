@@ -27,6 +27,7 @@ lastpage: 26
 page: 19-26
 order: 19
 cycles: false
+bibtex_author: Beygelzimer, Alina and Langford, John and Li, Lihong and Reyzin, Lev and Schapire, Robert
 author:
 - given: Alina
   family: Beygelzimer

@@ -26,6 +26,7 @@ lastpage: 37
 page: 29-37
 order: 29
 cycles: false
+bibtex_author: Larochelle, Hugo and Murray, Iain
 author:
 - given: Hugo
   family: Larochelle

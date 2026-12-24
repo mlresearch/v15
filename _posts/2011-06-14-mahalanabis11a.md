@@ -22,6 +22,7 @@ lastpage: 497
 page: 489-497
 order: 489
 cycles: false
+bibtex_author: Mahalanabis, Satyaki
 author:
 - given: Satyaki
   family: Mahalanabis

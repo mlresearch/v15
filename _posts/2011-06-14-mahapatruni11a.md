@@ -26,6 +26,7 @@ lastpage: 506
 page: 498-506
 order: 498
 cycles: false
+bibtex_author: Mahapatruni, Ravi Sastry Ganti and Gray, Alexander
 author:
 - given: Ravi Sastry Ganti
   family: Mahapatruni

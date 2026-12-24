@@ -21,6 +21,7 @@ lastpage: 198
 page: 190-198
 order: 190
 cycles: false
+bibtex_author: Bracegirdle, Chris and Barber, David
 author:
 - given: Chris
   family: Bracegirdle

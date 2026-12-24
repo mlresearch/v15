@@ -20,6 +20,7 @@ lastpage: 433
 page: 425-433
 order: 425
 cycles: false
+bibtex_author: Lakshminarayanan, Balaji and Bouchard, Guillaume and Archambeau, Cedric
 author:
 - given: Balaji
   family: Lakshminarayanan

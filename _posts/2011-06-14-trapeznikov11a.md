@@ -30,6 +30,7 @@ lastpage: 751
 page: 743-751
 order: 743
 cycles: false
+bibtex_author: Trapeznikov, Kirill and Saligrama, Venkatesh and Castanon, David
 author:
 - given: Kirill
   family: Trapeznikov
